@@ -16,7 +16,7 @@ public class PrimeNumber{
         scanner.close();
     }
 
-    // Method to check prime
+
     public static boolean isPrime(int n) {
         if (n <= 1) {
             return false;
